@@ -2,4 +2,4 @@
 
 This is the wiki of Notes234. To keep notes.
 
-[Notes](Notes234)
+[Page 2](Page-2-notes)
