@@ -23,3 +23,27 @@
 
 
 
+Top: Logo/name for app. 
+Under top: What language into what language? 
+Left: sidebar for navigation (minimize with icon at top)
+- minimize button
+-checkboxes for: 
+--Google translation
+--microsoft translation
+--word by word translation
+---grammar form
+---source
+---definition(s)
+
+
+When you put in the languages, it tells you a bit about that language/country and its known word order. 
+VO languages
+Subject–verb–object
+Verb–subject–object
+Verb–object–subject
+OV languages
+Subject–object–verb
+Object–subject–verb
+Object–verb–subject
+
+In the direct translation (in which the words are jumbled up to align with the native language), the words will be highlighted to indicate what form of grammar they are. 
