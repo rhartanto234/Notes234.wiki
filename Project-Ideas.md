@@ -47,3 +47,13 @@ Object–subject–verb
 Object–verb–subject
 
 In the direct translation (in which the words are jumbled up to align with the native language), the words will be highlighted to indicate what form of grammar they are. 
+
+
+
+
+
+OR: 
+
+A thing that helps you draw stuff with perspective. 
+1. It asks you to place vanishing points(1-2) 
+2. There are x, y, and z planes. if you hold A while clicking, the line is drawn aligned with the x axis. same with y and z axis. 
